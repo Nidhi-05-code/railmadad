@@ -1,0 +1,398 @@
+text,category
+train run late hour announce,train_operations
+train delay info provide,train_operations
+train stop outer signal long time,train_operations
+train frequent stop reason give,train_operations
+arrival late no update give,train_operations
+train hold signal long without notice,train_operations
+train late passenger no inform,train_operations
+train stop midway reason unclear,train_operations
+train delay hour without announcement,train_operations
+train divert prior notice,train_operations
+platform overcrowd train late,train_operations
+train halt outer long duration,train_operations
+train slow movement cause delay,train_operations
+train unexpected stop multiple time,train_operations
+train depart late schedule,train_operations
+train arrival delay no display update,train_operations
+train stop track long reason unknown,train_operations
+train delay heavy crowd platform,train_operations
+train run slow whole route,train_operations
+train hold unknown reason,train_operations
+continuous delay arrival time extend,train_operations
+train not reach on expected time,train_operations
+train halt several minute between station,train_operations
+train movement extremely slow,train_operations
+train behind schedule long time,train_operations
+train reach destination late reason tell,train_operations
+train long halt outer signal,train_operations
+train late hour track issue,train_operations
+train stop sudden long duration,train_operations
+train continuously running behind time,train_operations
+train unexpected halt frequent delay,train_operations
+train hold midway without information,train_operations
+train slow due congestion track,train_operations
+train delay poor communication passenger,train_operations
+train arrival inconsistent cause confusion,train_operations
+train leave origin late no notice,train_operations
+train frequent hold track work,train_operations
+train stand still long no update,train_operations
+train major delay travel affect,train_operations
+train long stop near station,train_operations
+train halt long due signal failure,train_operations
+train unusual delay disturb schedule,train_operations
+train delay cause inconvenience passenger,train_operations
+train pause route multiple time,train_operations
+train slow unexpected interval,train_operations
+train reach late expected arrival,train_operations
+train take longer usual travel,train_operations
+train movement delay dense traffic,train_operations
+train arrival long delay cause issue,train_operations
+seat cushion damage coach,coach_maintenance
+window jam open coach,coach_maintenance
+berth padding tear uncomfortable,coach_maintenance
+coach door close properly,coach_maintenance
+seat broken cause discomfort,coach_maintenance
+ladder berth broken coach,coach_maintenance
+table near berth broken,coach_maintenance
+coach interior damage need repair,coach_maintenance
+window lock faulty coach,coach_maintenance
+coach floor uneven difficult walk,coach_maintenance
+coach wall panel loose,coach_maintenance
+berth lock defective rail movement,coach_maintenance
+seat mechanism not function coach,coach_maintenance
+luggage rack loose unsafe,coach_maintenance
+coach fan cover broken risk,coach_maintenance
+coach step misaligned unsafe,coach_maintenance
+reading light panel loose coach,coach_maintenance
+window glass crack coach,coach_maintenance
+seat bolt loose coach,coach_maintenance
+berth hinge rust need repair,coach_maintenance
+coach roof panel vibrating,coach_maintenance
+door handle stiff open difficult,coach_maintenance
+berth strap tear unsafe sleep,coach_maintenance
+washroom door jam click sound,coach_maintenance
+seat frame bent coach,coach_maintenance
+berth support rod loose,coach_maintenance
+coach ceiling panel fall risk,coach_maintenance
+window shutter stuck need fix,coach_maintenance
+seat footrest broken,coach_maintenance
+coach ventilator grill broken,coach_maintenance
+berth surface uneven uncomfortable,coach_maintenance
+table hinge loose coach,coach_maintenance
+coach panel broken sharp edge,coach_maintenance
+coach partition door stuck,coach_maintenance
+rack screw missing unstable,coach_maintenance
+coach plug point cover broken,coach_maintenance
+coach curtain rod loose,coach_maintenance
+seat armrest broken coach,coach_maintenance
+coach flooring crack unsafe,coach_maintenance
+berth ladder unstable need fix,coach_maintenance
+coach mirror loose washroom,coach_maintenance
+coach handle bar broken,coach_maintenance
+seat upholstery tear badly,coach_maintenance
+coach frame vibrate excessive,coach_maintenance
+coach compartment panel open,coach_maintenance
+berth lock jam cannot use,coach_maintenance
+coach aluminum panel dent,coach_maintenance
+coach door rubber worn gap,coach_maintenance
+coach interior screw protrude unsafe,coach_maintenance
+ac vent leak water, electrical_ac_issues
+light flicker coach need fix, electrical_ac_issues
+charger point not work coach, electrical_ac_issues
+fan not run coach, electrical_ac_issues
+ac blow hot air instead cool, electrical_ac_issues
+coach light dim visibility low, electrical_ac_issues
+charging socket spark unsafe, electrical_ac_issues
+ac temperature high not adjustable, electrical_ac_issues
+fan noise loud disturb passenger, electrical_ac_issues
+ac unit stop mid journey, electrical_ac_issues
+usb port not function coach, electrical_ac_issues
+light not switch coach, electrical_ac_issues
+coach power outage sudden, electrical_ac_issues
+ac smell foul need clean, electrical_ac_issues
+fan blade broken unsafe, electrical_ac_issues
+ac airflow weak coach, electrical_ac_issues
+electrical panel heat coach, electrical_ac_issues
+reading light not work berth, electrical_ac_issues
+ac compressor noise loud, electrical_ac_issues
+mobile charger port loose, electrical_ac_issues
+coach headlight malfunction complaint, electrical_ac_issues
+ac duct block dust, electrical_ac_issues
+coach switch board broken, electrical_ac_issues
+fan speed low not effective, electrical_ac_issues
+coach interior light fuse, electrical_ac_issues
+ac cool uneven coach, electrical_ac_issues
+charging point trip repeatedly, electrical_ac_issues
+light panel loose coach, electrical_ac_issues
+ac cannot turn, electrical_ac_issues
+fan not stop switch broken, electrical_ac_issues
+ac indicator not show temperature, electrical_ac_issues
+socket burn mark unsafe, electrical_ac_issues
+led light flick nonstop, electrical_ac_issues
+plug point hold loose device fall, electrical_ac_issues
+coach emergency light not work, electrical_ac_issues
+ac motor vibrate heavy, electrical_ac_issues
+fan switch faulty coach, electrical_ac_issues
+ac not cool peak heat, electrical_ac_issues
+coach night lamp not glow, electrical_ac_issues
+ac thermostat malfunction, electrical_ac_issues
+charger output weak slow charge, electrical_ac_issues
+coach wiring exposed danger, electrical_ac_issues
+ac pipe drip floor wet, electrical_ac_issues
+usb socket dead entire coach, electrical_ac_issues
+fan grill loose noise, electrical_ac_issues
+ac smell chemical unsafe, electrical_ac_issues
+nonfunctional electric bell seat, electrical_ac_issues
+coach inverter noise loud, electrical_ac_issues
+ac freeze coil airflow block, electrical_ac_issues
+toilet smell strong coach dirty,cleanliness_hygiene
+coach window pane full dust,cleanliness_hygiene
+floor muddy require clean,cleanliness_hygiene
+washbasin clog water overflow,cleanliness_hygiene
+seat cushion stain unclean,cleanliness_hygiene
+coach full insects bite passenger,cleanliness_hygiene
+trash under seat not remove,cleanliness_hygiene
+toilet floor wet slippery unsafe,cleanliness_hygiene
+coach curtain dusty unwashed,cleanliness_hygiene
+washroom tap leak floor wet,cleanliness_hygiene
+dustbin overflow garbage smell,cleanliness_hygiene
+berth area spider web visible,cleanliness_hygiene
+coach smell foul require sanitize,cleanliness_hygiene
+toilet flush not work clean,cleanliness_hygiene
+dust layer fan cause allergy,cleanliness_hygiene
+food tray dirty unhygienic use,cleanliness_hygiene
+seat back pocket full trash,cleanliness_hygiene
+floor sticky not mop properly,cleanliness_hygiene
+handrail greasy dirty touch,cleanliness_hygiene
+coach wall stain require wipe,cleanliness_hygiene
+washroom mirror stain unclear,cleanliness_hygiene
+coach full cockroach night,cleanliness_hygiene
+toilet tissue absent hygiene poor,cleanliness_hygiene
+coach air smell sweat stale,cleanliness_hygiene
+trash smell spread entire coach,cleanliness_hygiene
+mosquito many coach disturb passenger,cleanliness_hygiene
+toilet seat broken dirty,cleanliness_hygiene
+washroom bucket dirty stain,cleanliness_hygiene
+coach carpet unclean dusty,cleanliness_hygiene
+bottle holder full dust,cleanliness_hygiene
+coach mat smell bad,cleanliness_hygiene
+train toilet wall spit mark,cleanliness_hygiene
+coach entrance wet muddy,cleanliness_hygiene
+dust accumulate light fixture,cleanliness_hygiene
+trash pile near berth,cleanliness_hygiene
+washroom drain smell strong,cleanliness_hygiene
+coach floor litter packet everywhere,cleanliness_hygiene
+berth side table sticky,cleanliness_hygiene
+coach window sill full stain,cleanliness_hygiene
+toilet floor not clean journey start,cleanliness_hygiene
+coach smell urine unbearable,cleanliness_hygiene
+washroom dustbin not empty,cleanliness_hygiene
+seat cover dirty not replace,cleanliness_hygiene
+coach mirror fingerprint smudge,cleanliness_hygiene
+toilet door handle dirty unhygienic,cleanliness_hygiene
+washroom soap dispenser empty,cleanliness_hygiene
+coach pantry area with food spill,cleanliness_hygiene
+berth sheet smell not washed,cleanliness_hygiene
+coach switch panel dusty grimy,cleanliness_hygiene
+toilet exhaust not work smell trap,cleanliness_hygiene
+washroom water tank empty entire route,water_availability
+coach washbasin no water supply,water_availability
+toilet tap dry cannot wash hand,water_availability
+drinking water tank empty no refill,water_availability
+coach no water morning difficult use toilet,water_availability
+washroom water pressure low not usable,water_availability
+water tap leak cause puddle coach,water_availability
+coach toilet no flush water,water_availability
+passenger thirsty no drinking water coach,water_availability
+toilet handwash empty no refill,water_availability
+coach water finish after few hour,water_availability
+washroom foul smell due stagnant water,water_availability
+tank refill delay passenger suffer,water_availability
+drinking water smell bad undrinkable,water_availability
+washroom pipe broken water leak floor,water_availability
+coach water inconsistent flow disturb use,water_availability
+toilet bucket dirty water unhygienic,water_availability
+coach water extremely hot cannot use,water_availability
+washroom water muddy brown color,water_availability
+drinking water tap broken no supply,water_availability
+coach urinal no water flush,water_availability
+passenger request water not provided,water_availability
+train no clean drinking water entire journey,water_availability
+toilet flush weak due no water pressure,water_availability
+coach washroom water splash everywhere leak,water_availability
+tank water finish mid journey,water_availability
+drinking water cold not available summer,water_availability
+coach dispenser empty no refill done,water_availability
+washroom water trickle slow difficult clean,water_availability
+coach no soap no water hygiene poor,water_availability
+coach water flow stop suddenly,water_availability
+toilet water dirty smell strong,water_availability
+drinking water hot unpleasant drink,water_availability
+coach tap loose constant leak,water_availability
+toilet floor wet due leak water,water_availability
+washroom drainage block water accumulate,water_availability
+coach refill staff ignore request water,water_availability
+passenger struggle wash hand no water,water_availability
+coach drinking water bottle not supply,water_availability
+sink water overflow drain choke,water_availability
+toilet flush spray dirty water,water_availability
+coach no water night extremely inconvenient,water_availability
+washroom water load finish unexpected,water_availability
+drinking water container dirty not clean,water_availability
+coach toilet basin dry soap absent,water_availability
+tap knob broken cannot open water,water_availability
+coach food prep area no water,water_availability
+passenger need water medicine not available,water_availability
+coach water contamination cause stomach issue,water_availability
+washroom water supply unstable entire journey,water_availability
+meal cold serve late coach,​catering_food
+food portion small quality poor,​catering_food
+train food taste bad smell weird,​catering_food
+catering staff delay meal serve,​catering_food
+rice undercooked passenger unable eat,​catering_food
+chapati hard chew difficult eat,​catering_food
+tea watery low quality,​catering_food
+coffee cold sugar missing,​catering_food
+breakfast stale bread serve passenger,​catering_food
+meal packet dirty unhygienic,​catering_food
+water bottle overprice vendor,​catering_food
+food packet insect found inside,​catering_food
+catering staff rude ignore order,​catering_food
+snack soggy taste unpleasant,​catering_food
+food quantity reduce charge high,​catering_food
+milk sour bad smell,​catering_food
+juice packet expired date,​catering_food
+curd watery diluted quality low,​catering_food
+vendor serve cold roti poor taste,​catering_food
+meal oily spicy passenger discomfort,​catering_food
+vendor refuse give bill food,​catering_food
+food reheat multiple time taste bad,​catering_food
+train pantry hygiene bad dirty area,​catering_food
+food leak packet messy,​catering_food
+catering staff skip order no response,​catering_food
+vendor serve burnt paratha unhealthy,​catering_food
+rice sticky smell foul,​catering_food
+snack quantity less overpriced,​catering_food
+food tray dirty stain leftover,​catering_food
+breakfast late serve passenger hungry,​catering_food
+vendor give wrong order deny change,​catering_food
+food taste bland no flavor,​catering_food
+meal packet seal broken unsafe,​catering_food
+vendor handle food without glove,​catering_food
+pantry staff argue complaint ignore,​catering_food
+water pouch dirty dusty,​catering_food
+vendor recycle leftover food unsafe,​catering_food
+omelette raw inside not cooked,​catering_food
+dal watery no taste,​catering_food
+paneer dish smell spoiled,​catering_food
+roti rubbery stale,​catering_food
+vendor charge extra for same item,​catering_food
+food too salty cannot eat,​catering_food
+vendor not provide drinking water,​catering_food
+food delivery wrong coach delay,​catering_food
+meal portion uneven unfair,​catering_food
+food box crack spill everywhere,​catering_food
+billing overcharge compared menu,​catering_food
+snack packet tampered unsafe eat,​catering_food
+catering not provide veg meal option,​catering_food
+bag steal train passenger helpless,security_theft
+mobile phone snatch moving train,security_theft
+wallet missing berth suspect theft,security_theft
+unauthorized person enter coach unsafe,security_theft
+luggage chain break bag remove,security_theft
+vendor steal money during crowd,security_theft
+pickpocket activity platform high,security_theft
+coach door left open security risk,security_theft
+police late respond theft complaint,security_theft
+woman harass unsafe coach,security_theft
+thief snatch gold chain rush,security_theft
+security staff unavailable emergency,security_theft
+cctv coach not working safety issue,security_theft
+co passenger steal item from bag,security_theft
+unauthorized seller roam coach threaten passenger,security_theft
+crowd make easy pickpocket incident,security_theft
+police not patrol night train,security_theft
+berth area dark unsafe,security_theft
+luggage rack theft incident frequent,security_theft
+security guard ignore complaint,security_theft
+thief attempt open bag sleeper coach,security_theft
+robber enter coach night steal item,security_theft
+passenger threaten group demand money,security_theft
+chain pulling criminal activity happen,security_theft
+suspicious person follow passenger platform,security_theft
+handbag cut blade steal item,security_theft
+child safety concern stranger approach,security_theft
+coach light off increase theft chance,security_theft
+theft report no action taken,security_theft
+jewellery missing morning incident unknown,security_theft
+passenger bag replace duplicate empty bag,security_theft
+security staff sleep duty night,security_theft
+fake ticket checker extort money,security_theft
+robbery attempt near washroom passenger escape,security_theft
+thief steal shoe bag platform,security_theft
+crowded general coach major safety issue,security_theft
+police not check entry gate properly,security_theft
+drunk person harass co passenger unsafe,security_theft
+chain snatching near train door unsafe,security_theft
+pickpocket gang target tourist,security_theft
+panic situation thief run compartment,security_theft
+security make no announcement awareness,security_theft
+passport stolen from bag tourist panic,security_theft
+vendor misbehave threaten passenger,security_theft
+locker area break attempt theft,security_theft
+person without ticket enter coach unsafe,security_theft
+no security female coach night,security_theft
+robbery incident pantry area unsafe,security_theft
+attempt snatch phone window side,security_theft
+train stop remote area thief target coach,security_theft
+train overcrowd passenger struggle stand,overcrowding
+coach full people push unsafe,overcrowding
+too many passenger board no space sit,overcrowding
+general coach extreme crowd difficult breathe,overcrowding
+passenger stand aisle long time discomfort,overcrowding
+heavy rush platform impossible move,overcrowding
+overcrowd compartment block washroom entry,overcrowding
+crowd exceed capacity unsafe travel,overcrowding
+passenger push fight seat due crowd,overcrowding
+train delay worsen crowd situation,overcrowding
+door area fill crowd risk fall,overcrowding
+senior citizen suffer due heavy rush,overcrowding
+women coach overcrowd unsafe environment,overcrowding
+ticket passenger not get space due unreserved crowd,overcrowding
+train staff allow extra people coach,overcrowding
+sleeper coach fill unauthorized people overcrowd,overcrowding
+crowded train cause suffocation passenger,overcrowding
+people sleep floor due lack space,overcrowding
+rampant overcrowd night train unsafe,overcrowding
+festival rush severe crowd manage fail,overcrowding
+compartment congestion make movement impossible,overcrowding
+passenger block exit door overcrowd coach,overcrowding
+child unsafe due heavy crowd,overcrowding
+no space walk coach overcrowd,overcrowding
+train overcrowd from origin point,overcrowding
+rush hour travel unbearable due crowd,overcrowding
+coach overcrowd luggage fall passenger unsafe,overcrowding
+train stop small station add more crowd,overcrowding
+platform overcrowd passenger panic situation,overcrowding
+passenger climb window due heavy crowd,overcrowding
+train exceed capacity dangerous travel,overcrowding
+ac coach overcrowd people sit floor,overcrowding
+passenger hold rail tight avoid fall crowd push,overcrowding
+crowded general compartment fight common,overcrowding
+coach aisle pack people stand entire journey,overcrowding
+station entrance overcrowd difficult enter train,overcrowding
+rush force passenger board moving train,overcrowding
+coach overcrowd thief hide easily,overcrowding
+sleeper berth share multiple passenger due crowd,overcrowding
+train staff not control crowd platform,overcrowding
+rush increase during holiday unsafe passenger,overcrowding
+overcrowd train make emergency exit impossible,overcrowding
+crowd pressure break seat handle,overcrowding
+passenger hang near door unsafe due crowd,overcrowding
+women struggle enter coach due heavy crowd,overcrowding
+train overcrowd cause delay deboard,overcrowding
+passenger forced stand near toilet due crowd,overcrowding
+rush sudden create panic inside coach,overcrowding
+door block by crowd hard inside,overcrowding
+people enter without ticket increase crowd,overcrowding

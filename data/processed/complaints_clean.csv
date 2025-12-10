@@ -1,0 +1,398 @@
+text,category
+electrical panel heat coach,_electrical_ac_issues
+food taste bland flavor,​catering_food
+toilet flush spray dirty water,water_availability
+window lock faulty coach,coach_maintenance
+washroom door jam click sound,coach_maintenance
+crowd exceed capacity unsafe travel,overcrowding
+seat frame bent coach,coach_maintenance
+dustbin overflow garbage smell,cleanliness_hygiene
+trash seat remove,cleanliness_hygiene
+senior citizen suffer due heavy rush,overcrowding
+train divert prior notice,train_operations
+overcrowd train make emergency exit impossible,overcrowding
+fan run coach,_electrical_ac_issues
+door handle stiff open difficult,coach_maintenance
+child unsafe due heavy crowd,overcrowding
+washroom drain smell strong,cleanliness_hygiene
+train delay cause inconvenience passenger,train_operations
+snack quantity less overpriced,​catering_food
+water pouch dirty dusty,​catering_food
+toilet exhaust work smell trap,cleanliness_hygiene
+train arrival delay display update,train_operations
+food portion small quality poor,​catering_food
+passenger bag replace duplicate empty bag,security_theft
+train run late hour announce,train_operations
+charging socket spark unsafe,_electrical_ac_issues
+ticket passenger get space due unreserved crowd,overcrowding
+coach ventilator grill broken,coach_maintenance
+train delay poor communication passenger,train_operations
+coach refill staff ignore request water,water_availability
+bag steal train passenger helpless,security_theft
+coach plug point cover broken,coach_maintenance
+crowded general coach major safety issue,security_theft
+pickpocket gang target tourist,security_theft
+coach interior damage need repair,coach_maintenance
+seat footrest broken,coach_maintenance
+coach light increase theft chance,security_theft
+food quantity reduce charge high,​catering_food
+toilet seat broken dirty,cleanliness_hygiene
+robber enter coach night steal item,security_theft
+plug point hold loose device fall,_electrical_ac_issues
+train reach destination late reason tell,train_operations
+crowd make easy pickpocket incident,security_theft
+table near berth broken,coach_maintenance
+sleeper berth share multiple passenger due crowd,overcrowding
+coach window pane full dust,cleanliness_hygiene
+window shutter stuck need fix,coach_maintenance
+berth lock jam cannot use,coach_maintenance
+train take longer usual travel,train_operations
+thief attempt open bag sleeper coach,security_theft
+coach partition door stuck,coach_maintenance
+meal cold serve late coach,​catering_food
+train long stop near station,train_operations
+train food taste bad smell weird,​catering_food
+coach handle bar broken,coach_maintenance
+train unexpected halt frequent delay,train_operations
+roti rubbery stale,​catering_food
+dust accumulate light fixture,cleanliness_hygiene
+toilet water dirty smell strong,water_availability
+washroom mirror stain unclear,cleanliness_hygiene
+berth area spider web visible,cleanliness_hygiene
+train halt several minute station,train_operations
+train hold midway without information,train_operations
+train staff control crowd platform,overcrowding
+coach headlight malfunction complaint,_electrical_ac_issues
+catering staff skip order response,​catering_food
+coach inverter noise loud,_electrical_ac_issues
+handbag cut blade steal item,security_theft
+train overcrowd cause delay deboard,overcrowding
+coach mat smell bad,cleanliness_hygiene
+ac pipe drip floor wet,_electrical_ac_issues
+train hold signal long without notice,train_operations
+train reach late expected arrival,train_operations
+coach overcrowd thief hide easily,overcrowding
+door area fill crowd risk fall,overcrowding
+tank water finish mid journey,water_availability
+festival rush severe crowd manage fail,overcrowding
+vendor misbehave threaten passenger,security_theft
+coach emergency light work,_electrical_ac_issues
+train frequent stop reason give,train_operations
+train run slow whole route,train_operations
+milk sour bad smell,​catering_food
+ac airflow weak coach,_electrical_ac_issues
+bottle holder full dust,cleanliness_hygiene
+coach fan cover broken risk,coach_maintenance
+coach water contamination cause stomach issue,water_availability
+coach compartment panel open,coach_maintenance
+passenger forced stand near toilet due crowd,overcrowding
+charging point trip repeatedly,_electrical_ac_issues
+passenger block exit door overcrowd coach,overcrowding
+coach switch panel dusty grimy,cleanliness_hygiene
+ac compressor noise loud,_electrical_ac_issues
+vendor give wrong order deny change,​catering_food
+vendor serve burnt paratha unhealthy,​catering_food
+attempt snatch phone window side,security_theft
+space walk coach overcrowd,overcrowding
+breakfast stale bread serve passenger,​catering_food
+omelette raw inside cooked,​catering_food
+coach ceiling panel fall risk,coach_maintenance
+police check entry gate properly,security_theft
+usb port function coach,_electrical_ac_issues
+train stop track long reason unknown,train_operations
+window glass crack coach,coach_maintenance
+passenger hold rail tight avoid fall crowd push,overcrowding
+train stop midway reason unclear,train_operations
+train hold unknown reason,train_operations
+toilet flush weak due water pressure,water_availability
+heavy rush platform impossible move,overcrowding
+train stop remote area thief target coach,security_theft
+coach power outage sudden,_electrical_ac_issues
+trash pile near berth,cleanliness_hygiene
+vendor provide drinking water,​catering_food
+rush force passenger board moving train,overcrowding
+train delay worsen crowd situation,overcrowding
+berth lock defective rail movement,coach_maintenance
+berth surface uneven uncomfortable,coach_maintenance
+vendor recycle leftover food unsafe,​catering_food
+platform overcrowd passenger panic situation,overcrowding
+tea watery low quality,​catering_food
+thief steal shoe bag platform,security_theft
+light switch coach,_electrical_ac_issues
+train delay heavy crowd platform,train_operations
+coach full cockroach night,cleanliness_hygiene
+train behind schedule long time,train_operations
+ac cannot turn,_electrical_ac_issues
+door block crowd hard inside,overcrowding
+wallet missing berth suspect theft,security_theft
+ac thermostat malfunction,_electrical_ac_issues
+unauthorized seller roam coach threaten passenger,security_theft
+berth area dark unsafe,security_theft
+coach curtain dusty unwashed,cleanliness_hygiene
+tank refill delay passenger suffer,water_availability
+washroom water load finish unexpected,water_availability
+coach carpet unclean dusty,cleanliness_hygiene
+ac duct block dust,_electrical_ac_issues
+train stop small station add crowd,overcrowding
+jewellery missing morning incident unknown,security_theft
+usb socket dead entire coach,_electrical_ac_issues
+coach full insect bite passenger,cleanliness_hygiene
+police late respond theft complaint,security_theft
+train frequent hold track work,train_operations
+coach wiring exposed danger,_electrical_ac_issues
+food salty cannot eat,​catering_food
+meal oily spicy passenger discomfort,​catering_food
+coach pantry area food spill,cleanliness_hygiene
+berth sheet smell washed,cleanliness_hygiene
+coach wall panel loose,coach_maintenance
+ac smell foul need clean,_electrical_ac_issues
+handrail greasy dirty touch,cleanliness_hygiene
+mosquito many coach disturb passenger,cleanliness_hygiene
+train late passenger inform,train_operations
+paneer dish smell spoiled,​catering_food
+many passenger board space sit,overcrowding
+washbasin clog water overflow,cleanliness_hygiene
+platform overcrowd train late,train_operations
+drinking water hot unpleasant drink,water_availability
+coach light dim visibility low,_electrical_ac_issues
+coach panel broken sharp edge,coach_maintenance
+water tap leak cause puddle coach,water_availability
+coach water night extremely inconvenient,water_availability
+security make announcement awareness,security_theft
+drinking water smell bad undrinkable,water_availability
+general coach extreme crowd difficult breathe,overcrowding
+passenger request water provided,water_availability
+coach mirror loose washroom,coach_maintenance
+woman struggle enter coach due heavy crowd,overcrowding
+seat back pocket full trash,cleanliness_hygiene
+toilet smell strong coach dirty,cleanliness_hygiene
+washroom water trickle slow difficult clean,water_availability
+coach frame vibrate excessive,coach_maintenance
+coach roof panel vibrating,coach_maintenance
+ac cool uneven coach,_electrical_ac_issues
+coach door rubber worn gap,coach_maintenance
+ac smell chemical unsafe,_electrical_ac_issues
+luggage chain break bag remove,security_theft
+coach interior screw protrude unsafe,coach_maintenance
+coach water flow stop suddenly,water_availability
+berth hinge rust need repair,coach_maintenance
+train movement extremely slow,train_operations
+train stand still long update,train_operations
+nonfunctional electric bell seat,_electrical_ac_issues
+coach interior light fuse,_electrical_ac_issues
+seat bolt loose coach,coach_maintenance
+drinking water cold available summer,water_availability
+washroom pipe broken water leak floor,water_availability
+compartment congestion make movement impossible,overcrowding
+train overcrowd passenger struggle stand,overcrowding
+washroom soap dispenser empty,cleanliness_hygiene
+light panel loose coach,_electrical_ac_issues
+ac freeze coil airflow block,_electrical_ac_issues
+washroom drainage block water accumulate,water_availability
+seat armrest broken coach,coach_maintenance
+drunk person harass co passenger unsafe,security_theft
+washroom water pressure low usable,water_availability
+chain snatching near train door unsafe,security_theft
+coach washbasin water supply,water_availability
+train exceed capacity dangerous travel,overcrowding
+thief snatch gold chain rush,security_theft
+coach floor litter packet everywhere,cleanliness_hygiene
+meal portion uneven unfair,​catering_food
+pantry staff argue complaint ignore,​catering_food
+washroom foul smell due stagnant water,water_availability
+vendor handle food without glove,​catering_food
+socket burn mark unsafe,_electrical_ac_issues
+train major delay travel affect,train_operations
+train halt outer long duration,train_operations
+food reheat multiple time taste bad,​catering_food
+coach window sill full stain,cleanliness_hygiene
+train clean drinking water entire journey,water_availability
+fan blade broken unsafe,_electrical_ac_issues
+coach entrance wet muddy,cleanliness_hygiene
+food delivery wrong coach delay,​catering_food
+food packet insect found inside,​catering_food
+mobile charger port loose,_electrical_ac_issues
+rampant overcrowd night train unsafe,overcrowding
+food tray dirty stain leftover,​catering_food
+coach aisle pack people stand entire journey,overcrowding
+dal watery taste,​catering_food
+station entrance overcrowd difficult enter train,overcrowding
+floor sticky mop properly,cleanliness_hygiene
+catering staff delay meal serve,​catering_food
+coach night lamp glow,_electrical_ac_issues
+toilet floor wet slippery unsafe,cleanliness_hygiene
+toilet tap dry cannot wash hand,water_availability
+washroom water tank empty entire route,water_availability
+crowd pressure break seat handle,overcrowding
+train stop outer signal long time,train_operations
+coach toilet flush water,water_availability
+reading light work berth,_electrical_ac_issues
+toilet floor wet due leak water,water_availability
+passenger struggle wash hand water,water_availability
+train long halt outer signal,train_operations
+coach switch board broken,_electrical_ac_issues
+coach door left open security risk,security_theft
+coach dispenser empty refill done,water_availability
+theft report action taken,security_theft
+vendor serve cold roti poor taste,​catering_food
+train overcrowd origin point,overcrowding
+locker area break attempt theft,security_theft
+fan stop switch broken,_electrical_ac_issues
+berth support rod loose,coach_maintenance
+chain pulling criminal activity happen,security_theft
+train continuously running behind time,train_operations
+rack screw missing unstable,coach_maintenance
+passenger stand aisle long time discomfort,overcrowding
+ac unit stop mid journey,_electrical_ac_issues
+washroom water supply unstable entire journey,water_availability
+coach overcrowd luggage fall passenger unsafe,overcrowding
+ac motor vibrate heavy,_electrical_ac_issues
+passenger need water medicine available,water_availability
+berth side table sticky,cleanliness_hygiene
+mobile phone snatch moving train,security_theft
+train slow unexpected interval,train_operations
+people sleep floor due lack space,overcrowding
+reading light panel loose coach,coach_maintenance
+billing overcharge compared menu,​catering_food
+coach curtain rod loose,coach_maintenance
+tap knob broken cannot open water,water_availability
+toilet floor clean journey start,cleanliness_hygiene
+coach smell foul require sanitize,cleanliness_hygiene
+train slow movement cause delay,train_operations
+train leave origin late notice,train_operations
+train stop sudden long duration,train_operations
+coach air smell sweat stale,cleanliness_hygiene
+fan grill loose noise,_electrical_ac_issues
+security guard ignore complaint,security_theft
+child safety concern stranger approach,security_theft
+coach washroom water splash everywhere leak,water_availability
+coach aluminum panel dent,coach_maintenance
+berth padding tear uncomfortable,coach_maintenance
+drinking water container dirty clean,water_availability
+catering provide veg meal option,​catering_food
+vendor steal money crowd,security_theft
+train toilet wall spit mark,cleanliness_hygiene
+train unusual delay disturb schedule,train_operations
+ac coach overcrowd people sit floor,overcrowding
+toilet handwash empty refill,water_availability
+coffee cold sugar missing,​catering_food
+fake ticket checker extort money,security_theft
+arrival late update give,train_operations
+meal packet dirty unhygienic,​catering_food
+passenger push fight seat due crowd,overcrowding
+charger point work coach,_electrical_ac_issues
+coach soap water hygiene poor,water_availability
+person without ticket enter coach unsafe,security_theft
+toilet bucket dirty water unhygienic,water_availability
+trash smell spread entire coach,cleanliness_hygiene
+ac vent leak water,_electrical_ac_issues
+washroom water muddy brown color,water_availability
+seat mechanism function coach,coach_maintenance
+train movement delay dense traffic,train_operations
+train slow due congestion track,train_operations
+vendor refuse give bill food,​catering_food
+drinking water tank empty refill,water_availability
+overcrowd compartment block washroom entry,overcrowding
+train late hour track issue,train_operations
+co passenger steal item bag,security_theft
+coach tap loose constant leak,water_availability
+snack soggy taste unpleasant,​catering_food
+vendor charge extra item,​catering_food
+food tray dirty unhygienic use,cleanliness_hygiene
+panic situation thief run compartment,security_theft
+charger output weak slow charge,_electrical_ac_issues
+luggage rack loose unsafe,coach_maintenance
+ac cool peak heat,_electrical_ac_issues
+ac indicator show temperature,_electrical_ac_issues
+train delay hour without announcement,train_operations
+coach step misaligned unsafe,coach_maintenance
+unauthorized person enter coach unsafe,security_theft
+train depart late schedule,train_operations
+washroom tap leak floor wet,cleanliness_hygiene
+train halt long due signal failure,train_operations
+crowded train cause suffocation passenger,overcrowding
+suspicious person follow passenger platform,security_theft
+drinking water tap broken supply,water_availability
+meal packet seal broken unsafe,​catering_food
+passenger climb window due heavy crowd,overcrowding
+sink water overflow drain choke,water_availability
+coach water finish hour,water_availability
+coach water inconsistent flow disturb use,water_availability
+snack packet tampered unsafe eat,​catering_food
+train staff allow extra people coach,overcrowding
+rice undercooked passenger unable eat,​catering_food
+rush increase holiday unsafe passenger,overcrowding
+sleeper coach fill unauthorized people overcrowd,overcrowding
+pickpocket activity platform high,security_theft
+train pantry hygiene bad dirty area,​catering_food
+coach water morning difficult use toilet,water_availability
+dust layer fan cause allergy,cleanliness_hygiene
+train pause route multiple time,train_operations
+coach urinal water flush,water_availability
+coach mirror fingerprint smudge,cleanliness_hygiene
+cctv coach working safety issue,security_theft
+catering staff rude ignore order,​catering_food
+ac temperature high adjustable,_electrical_ac_issues
+seat broken cause discomfort,coach_maintenance
+train delay info provide,train_operations
+seat cushion damage coach,coach_maintenance
+table hinge loose coach,coach_maintenance
+passenger thirsty drinking water coach,water_availability
+train arrival inconsistent cause confusion,train_operations
+juice packet expired date,​catering_food
+seat upholstery tear badly,coach_maintenance
+passport stolen bag tourist panic,security_theft
+coach door close properly,coach_maintenance
+curd watery diluted quality low,​catering_food
+coach toilet basin dry soap absent,water_availability
+train unexpected stop multiple time,train_operations
+luggage rack theft incident frequent,security_theft
+berth ladder unstable need fix,coach_maintenance
+rice sticky smell foul,​catering_food
+coach wall stain require wipe,cleanliness_hygiene
+security staff sleep duty night,security_theft
+passenger hang near door unsafe due crowd,overcrowding
+fan switch faulty coach,_electrical_ac_issues
+woman harass unsafe coach,security_theft
+crowded general compartment fight common,overcrowding
+passenger threaten group demand money,security_theft
+coach food prep area water,water_availability
+ladder berth broken coach,coach_maintenance
+window jam open coach,coach_maintenance
+washroom bucket dirty stain,cleanliness_hygiene
+seat cover dirty replace,cleanliness_hygiene
+rush sudden create panic inside coach,overcrowding
+coach smell urine unbearable,cleanliness_hygiene
+toilet tissue absent hygiene poor,cleanliness_hygiene
+coach floor uneven difficult walk,coach_maintenance
+train arrival long delay cause issue,train_operations
+robbery incident pantry area unsafe,security_theft
+coach drinking water bottle supply,water_availability
+chapati hard chew difficult eat,​catering_food
+train reach expected time,train_operations
+police patrol night train,security_theft
+toilet flush work clean,cleanliness_hygiene
+breakfast late serve passenger hungry,​catering_food
+toilet door handle dirty unhygienic,cleanliness_hygiene
+food box crack spill everywhere,​catering_food
+security female coach night,security_theft
+water bottle overprice vendor,​catering_food
+security staff unavailable emergency,security_theft
+floor muddy require clean,cleanliness_hygiene
+led light flick nonstop,_electrical_ac_issues
+seat cushion stain unclean,cleanliness_hygiene
+woman coach overcrowd unsafe environment,overcrowding
+light flicker coach need fix,_electrical_ac_issues
+rush hour travel unbearable due crowd,overcrowding
+coach flooring crack unsafe,coach_maintenance
+robbery attempt near washroom passenger escape,security_theft
+coach water extremely hot cannot use,water_availability
+fan speed low effective,_electrical_ac_issues
+people enter without ticket increase crowd,overcrowding
+continuous delay arrival time extend,train_operations
+washroom dustbin empty,cleanliness_hygiene
+berth strap tear unsafe sleep,coach_maintenance
+fan noise loud disturb passenger,_electrical_ac_issues
+food leak packet messy,​catering_food
+coach full people push unsafe,overcrowding
+ac blow hot air instead cool,_electrical_ac_issues
